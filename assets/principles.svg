@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="252" viewBox="0 0 1000 252" role="img" aria-labelledby="title desc">
+  <title id="title">Principles</title>
+  <desc id="desc">Fundamentals before features. Fix the system, not the symptom. Build for decades, not quarters.</desc>
+  <defs><style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+    .head { font-size: 13px; fill: #6e7681; letter-spacing: 1px; }
+    .idx { font-size: 12px; fill: #58a6ff; letter-spacing: 2px; }
+    .strong { font-size: 20px; font-weight: 700; fill: #e6edf3; }
+    .dim { font-size: 20px; font-weight: 500; fill: #6e7681; }
+    .card { fill: #161b22; stroke: #30363d; stroke-width: 1.2; }
+    .accent { fill: #58a6ff; }
+    .item { animation: rise 0.7s ease-out both; }
+    .layer { fill: #58a6ff; animation: lift 3.2s ease-in-out infinite; }
+    .link { stroke: #58a6ff; stroke-opacity: 0.6; stroke-width: 1.5; fill: none; stroke-dasharray: 3 5; animation: dash 1.4s linear infinite; }
+    .leaf { fill: #0d1117; stroke: #58a6ff; stroke-width: 1.6; animation: blink 3s ease-in-out infinite; }
+    .rootnode { fill: #3fb950; }
+    .halo { fill: #58a6ff; fill-opacity: 0.5; transform-box: fill-box; transform-origin: center; animation: halo 3s ease-out infinite; }
+    .axis { stroke: #30363d; stroke-width: 2; stroke-linecap: round; fill: none; }
+    .tick { stroke: #6e7681; stroke-width: 1.5; }
+    .grow { stroke: #58a6ff; stroke-width: 3; stroke-linecap: round; fill: none; stroke-dasharray: 56; animation: grow 6s ease-in-out infinite; }
+    .arrow { fill: #58a6ff; animation: arrowshow 6s ease-in-out infinite; }
+    @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    @keyframes lift { 0%, 100% { fill-opacity: 0.25; } 30%, 60% { fill-opacity: 1; } }
+    @keyframes dash { to { stroke-dashoffset: -16; } }
+    @keyframes blink { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+    @keyframes halo { 0% { transform: scale(1); opacity: 0.7; } 100% { transform: scale(3.4); opacity: 0; } }
+    @keyframes grow { 0% { stroke-dashoffset: 56; } 55%, 85% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 56; } }
+    @keyframes arrowshow { 0%, 50% { opacity: 0; } 60%, 85% { opacity: 1; } 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .item, .layer, .link, .leaf, .halo, .grow, .arrow { animation: none !important; } }
+  </style></defs>
+  <rect x="10" y="8" width="980" height="236" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text class="mono head" x="51" y="42">// principles</text>
+  <g class="item" style="animation-delay:0.15s">
+    <rect class="card" x="30" y="58" width="300" height="164" rx="14"/>
+    <rect class="accent" x="54" y="78" width="28" height="3" rx="1.5"/>
+    <text class="mono idx" x="54" y="104">01</text>
+    <text class="mono strong" x="54" y="174">Fundamentals</text>
+    <text class="mono dim" x="54" y="200">before features.</text>
+    <g transform="translate(242 80)">
+      <rect class="layer" x="0"  y="46" width="64" height="11" rx="3" style="animation-delay:0s"/>
+      <rect class="layer" x="7"  y="30" width="50" height="11" rx="3" style="animation-delay:0.5s"/>
+      <rect class="layer" x="14" y="14" width="36" height="11" rx="3" style="animation-delay:1s"/>
+    </g>
+  </g>
+  <g class="item" style="animation-delay:0.35s">
+    <rect class="card" x="350" y="58" width="300" height="164" rx="14"/>
+    <rect class="accent" x="374" y="78" width="28" height="3" rx="1.5"/>
+    <text class="mono idx" x="374" y="104">02</text>
+    <text class="mono strong" x="374" y="174">Fix the system,</text>
+    <text class="mono dim" x="374" y="200">not the symptom.</text>
+    <g transform="translate(562 80)">
+      <line class="link" x1="32" y1="50" x2="8"  y2="12"/>
+      <line class="link" x1="32" y1="50" x2="32" y2="8"/>
+      <line class="link" x1="32" y1="50" x2="56" y2="12"/>
+      <circle class="leaf" cx="8"  cy="12" r="5" style="animation-delay:0.6s"/>
+      <circle class="leaf" cx="32" cy="8"  r="5" style="animation-delay:0.9s"/>
+      <circle class="leaf" cx="56" cy="12" r="5" style="animation-delay:1.2s"/>
+      <circle class="halo" cx="32" cy="50" r="6"/>
+      <circle class="rootnode" cx="32" cy="50" r="6"/>
+    </g>
+  </g>
+  <g class="item" style="animation-delay:0.55s">
+    <rect class="card" x="670" y="58" width="300" height="164" rx="14"/>
+    <rect class="accent" x="694" y="78" width="28" height="3" rx="1.5"/>
+    <text class="mono idx" x="694" y="104">03</text>
+    <text class="mono strong" x="694" y="174">Build for decades,</text>
+    <text class="mono dim" x="694" y="200">not quarters.</text>
+    <g transform="translate(882 80)">
+      <line class="axis" x1="4" y1="40" x2="60" y2="40"/>
+      <line class="tick" x1="4" y1="34" x2="4" y2="46"/>
+      <line class="tick" x1="18" y1="34" x2="18" y2="46"/>
+      <line class="tick" x1="32" y1="34" x2="32" y2="46"/>
+      <line class="tick" x1="46" y1="34" x2="46" y2="46"/>
+      <line class="tick" x1="60" y1="34" x2="60" y2="46"/>
+      <line class="grow" x1="4" y1="40" x2="60" y2="40"/>
+      <path class="arrow" d="M60 33 L70 40 L60 47 Z"/>
+    </g>
+  </g>
+</svg>
